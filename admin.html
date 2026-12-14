@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin CMS — The Instructor Noir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="admin-page">
+  <div class="hero-grid-bg admin-grid-bg" aria-hidden="true"></div>
+  <div class="hero-glow admin-glow" aria-hidden="true"></div>
+
+  <main id="admin-main" class="container admin-main-wrap">
+    <!-- Section Login (Tampil jika belum login) -->
+    <section id="login-section" class="bento-card auth-card hidden">
+      <span class="eyebrow-pill">&#10022; Akses Terbatas</span>
+      <h1 id="login-heading" class="auth-title">Admin Login</h1>
+      <p id="login-subtitle" class="section-desc auth-desc">
+        Masuk untuk mengelola konten portofolio The Instructor Noir.
+      </p>
+      <form id="login-form" class="form-stack">
+        <div class="form-group">
+          <label for="login-email">Email</label>
+          <input id="login-email" type="email" name="email" placeholder="admin@example.com" required autocomplete="email">
+        </div>
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" name="password" placeholder="Masukkan password" required autocomplete="current-password">
+        </div>
+        <p id="login-error" class="status-message error-text hidden" role="alert"></p>
+        <button id="login-submit-btn" type="submit" class="btn-primary-pill btn-full">Masuk &rarr;</button>
+      </form>
+      <p class="auth-back-wrap">
+        <a id="login-back-link" href="index.html" class="text-link">&larr; Kembali ke Portofolio</a>
+      </p>
+    </section>
+
+    <!-- Dashboard Mini CMS (Tampil jika sudah login) -->
+    <section id="cms-dashboard" class="cms-shell hidden">
+      <header id="admin-header" class="bento-card admin-topbar">
+        <div>
+          <span class="eyebrow-pill">&#9733; Mini CMS &mdash; The Instructor Noir</span>
+          <h1 id="dashboard-heading" class="dashboard-title">Dashboard Konten</h1>
+        </div>
+        <div id="admin-actions" class="admin-actions">
+          <a id="back-to-site-link" href="index.html" class="btn-secondary-pill btn-sm">Lihat Portofolio</a>
+          <button id="logout-btn" type="button" class="btn-danger-pill btn-sm">Logout</button>
+        </div>
+      </header>
+
+      <div class="admin-grid-layout">
+        <!-- Form Tambah Konten (Create) -->
+        <section id="add-content-section" class="bento-card panel">
+          <h2 id="add-content-heading" class="panel-title">Tambah Konten Baru</h2>
+          <form id="add-content-form" class="form-stack">
+            <div class="form-group">
+              <label for="content-title">Judul</label>
+              <input id="content-title" type="text" name="title" placeholder="Contoh: Eksperimen Query Aggregasi SQL" required>
+            </div>
+            <div class="form-group">
+              <label for="content-category">Kategori</label>
+              <input id="content-category" type="text" name="category" placeholder="Contoh: Backend / Data Analis, Musik Instrumental & Game, Catatan Belajar" required>
+            </div>
+            <div class="form-group">
+              <label for="content-image-url">URL Gambar (Opsional)</label>
+              <input id="content-image-url" type="url" name="image_url" placeholder="https://contoh.com/gambar.jpg">
+            </div>
+            <div class="form-group">
+              <label for="content-summary">Ringkasan Singkat</label>
+              <textarea id="content-summary" name="summary" rows="2" placeholder="Ringkasan singkat yang tampil di kartu portofolio" required></textarea>
+            </div>
+            <div class="form-group">
+              <label for="content-body">Isi Lengkap</label>
+              <textarea id="content-body" name="content" rows="6" placeholder="Tulis dokumentasi atau catatan lengkap di sini..." required></textarea>
+            </div>
+            <p id="form-status" class="status-message hidden" role="status"></p>
+            <button id="add-content-submit-btn" type="submit" class="btn-primary-pill">Simpan Konten &rarr;</button>
+          </form>
+        </section>
+
+        <!-- Daftar Kelola & Hapus Konten (Read & Delete) -->
+        <section id="manage-content-section" class="bento-card panel">
+          <h2 id="manage-content-heading" class="panel-title">Kelola Konten</h2>
+          <div id="admin-content-list" class="admin-list"></div>
+          <p id="admin-empty-state" class="empty-state hidden">Belum ada konten tersimpan.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- Supabase Client CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>

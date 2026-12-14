@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daffa Arraya — The Instructor Noir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="public-page">
+  <!-- Sticky Glassmorphic Navigation Bar -->
+  <nav id="top-navbar" class="navbar" aria-label="Navigasi Utama">
+    <div class="container navbar-inner">
+      <a href="#hero-section" class="nav-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" fill="url(#navChromeGrad)"/>
+            <defs>
+              <linearGradient id="navChromeGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF"/>
+                <stop offset="50%" stop-color="#71717A"/>
+                <stop offset="100%" stop-color="#18181B"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Instructor Noir</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#pillars-section" class="nav-link">3 Pilar</a>
+        <a href="#portfolio-section" class="nav-link">Dokumentasi</a>
+        <a href="#manifesto-section" class="nav-link">Prinsip</a>
+        <a href="#main-footer" class="nav-link">Kontak</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="https://github.com/noir-daz" target="_blank" rel="noopener noreferrer" class="nav-secondary-link">GitHub</a>
+        <a href="mailto:daffaarya10@gmail.com" class="btn-primary-pill btn-sm">Hubungi &rarr;</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Subtle Grid Mask, Radial Glow & 3D Chrome Sparkles -->
+  <header id="hero-section" class="hero-wrapper">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="eyebrow-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          <p id="owner-role" class="eyebrow-text">The Instructor Noir &bull; Backend / Data Analyst</p>
+        </div>
+
+        <h1 id="owner-name" class="hero-title">
+          <span class="title-solid">Daffa Arraya</span>
+          <span class="title-gradient">The Instructor Noir</span>
+        </h1>
+
+        <p id="owner-hook" class="hero-lead">
+          Saya adalah The Instructor Noir, siswa RPL yang suka mengajari seseorang dalam apapun itu dan sedang melatih diri membangun web yang informatif, rapi, dan bermanfaat.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#portfolio-section" class="btn-primary-pill">
+            <span>Lihat Dokumentasi</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a href="#pillars-section" class="btn-secondary-pill">
+            <span>3 Pilar Utama</span>
+          </a>
+        </div>
+
+        <nav id="social-links" class="social-pill-row" aria-label="Tautan Media Sosial">
+          <a id="social-github" class="social-pill" href="https://github.com/noir-daz" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+          <a id="social-instagram" class="social-pill" href="https://instagram.com/arys_nux" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a>
+          <a id="social-email" class="social-pill" href="mailto:daffaarya10@gmail.com">daffaarya10@gmail.com</a>
+          <span id="social-facebook" class="social-pill social-pill-static" title="Facebook: arch noir">FB: arch noir</span>
+        </nav>
+      </div>
+
+      <!-- 3D Liquid Chrome 4-Point Sparkles Visual -->
+      <div class="hero-chrome-visual" aria-hidden="true">
+        <div class="chrome-glow-orb"></div>
+        <svg class="chrome-sparkles-svg" viewBox="0 0 360 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="chromeMain" x1="60" y1="40" x2="290" y2="300" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="35%" stop-color="#D4D4D8"/>
+              <stop offset="65%" stop-color="#52525B"/>
+              <stop offset="100%" stop-color="#18181B"/>
+            </linearGradient>
+            <linearGradient id="chromeHighlight" x1="180" y1="40" x2="180" y2="320" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+              <stop offset="50%" stop-color="#71717A" stop-opacity="0.3"/>
+              <stop offset="100%" stop-color="#050505" stop-opacity="0.8"/>
+            </linearGradient>
+            <linearGradient id="chromeSmall" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="55%" stop-color="#71717A"/>
+              <stop offset="100%" stop-color="#18181B"/>
+            </linearGradient>
+          </defs>
+          <!-- Primary 4-point Chrome Star -->
+          <path d="M185 44C191 124 226 159 306 165C226 171 191 206 185 286C179 206 144 171 64 165C144 159 179 124 185 44Z" fill="url(#chromeMain)" stroke="rgba(255,255,255,0.45)" stroke-width="1"/>
+          <path d="M185 44C191 124 226 159 306 165L185 165V44Z" fill="url(#chromeHighlight)"/>
+          <path d="M185 286C179 206 144 171 64 165L185 165V286Z" fill="rgba(5,5,5,0.35)"/>
+          <!-- Secondary Floating Chrome Sparkle (Top Right) -->
+          <path d="M292 48C294.5 76 306.5 88 334.5 90.5C306.5 93 294.5 105 292 133C289.5 105 277.5 93 249.5 90.5C277.5 88 289.5 76 292 48Z" fill="url(#chromeSmall)" stroke="rgba(255,255,255,0.35)" stroke-width="0.75"/>
+          <!-- Tertiary Floating Chrome Sparkle (Bottom Left) -->
+          <path d="M84 238C86 260 95 269 117 271C95 273 86 282 84 304C82 282 73 273 51 271C73 269 82 260 84 238Z" fill="url(#chromeSmall)" stroke="rgba(255,255,255,0.3)" stroke-width="0.75"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Monochrome Tech & Focus Strip -->
+  <section class="tech-strip" aria-label="Fokus & Teknologi">
+    <div class="container">
+      <div class="tech-strip-inner">
+        <span class="tech-strip-label">Fokus Pembelajaran &amp; Eksplorasi</span>
+        <div class="tech-strip-items">
+          <span class="tech-item">HTML5 &amp; CSS3</span>
+          <span class="tech-item">Vanilla JS (ES6+)</span>
+          <span class="tech-item">Backend Logic</span>
+          <span class="tech-item">Data Analysis</span>
+          <span class="tech-item">PostgreSQL / Supabase</span>
+          <span class="tech-item">Instrumental Game Audio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <!-- Section 3 Pilar (Grid 3 Kolom Statis dengan Highlight Tengah Putih Kontras Tinggi) -->
+    <section id="pillars-section" class="container section-block">
+      <div class="section-header">
+        <span class="eyebrow-pill">&#10022; Fondasi &amp; Ketertarikan</span>
+        <h2 id="pillars-heading" class="section-title">3 Pilar Utama</h2>
+        <p class="section-desc">
+          Tiga sisi yang membentuk cara saya belajar, bereksperimen, dan mendokumentasikan materi RPL.
+        </p>
+      </div>
+
+      <div id="pillars-grid" class="grid-3">
+        <article id="pillar-1" class="bento-card pillar-card">
+          <span class="card-tag">Pilar 1 &bull; Arah Teknis RPL</span>
+          <h3>Backend / Data Analis</h3>
+          <p>Tertarik pada langkah-langkah pengerjaan yang ada di backend, struktur data, dan alur logika sistem.</p>
+          <span class="pillar-meta">Logika &bull; Query &bull; Struktur Data</span>
+        </article>
+
+        <article id="pillar-2" class="bento-card pillar-card pillar-elevated">
+          <span class="card-tag">Pilar 2 &bull; Dunia Hobi</span>
+          <h3>Musik Instrumental &amp; Game</h3>
+          <p>Menyukai mendengarkan musik instrumental yang penuh irama dari sebuah game serta eksplorasi proyek lagu.</p>
+          <span class="pillar-meta">Ritme &bull; Melodi &bull; Proyek Lagu</span>
+        </article>
+
+        <article id="pillar-3" class="bento-card pillar-card">
+          <span class="card-tag">Pilar 3 &bull; Kebiasaan</span>
+          <h3>Catatan Belajar</h3>
+          <p>Mencatat apa saja yang perlu dikerjakan maupun yang ingin dipelajari di luar jam pelajaran itu sendiri.</p>
+          <span class="pillar-meta">Dokumentasi &bull; Refleksi &bull; Konsistensi</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Galeri / Daftar Konten Dinamis (Bento Grid Asimetris) -->
+    <section id="portfolio-section" class="container section-block">
+      <div class="section-header">
+        <span class="eyebrow-pill">&#9733; Selected Works &amp; Notes</span>
+        <h2 id="portfolio-heading" class="section-title">Dokumentasi &amp; Eksperimen</h2>
+        <p id="portfolio-subtitle" class="section-desc">
+          Dokumentasi proyek-proyek lagu, eksperimen sintaks di backend, dan catatan pelajaran RPL yang dipelajari.
+        </p>
+      </div>
+
+      <div id="portfolio-grid" class="grid-cards"></div>
+      <p id="portfolio-empty-state" class="empty-state hidden">Belum ada konten yang dipublikasikan.</p>
+    </section>
+
+    <!-- Section Penutup / Manifesto -->
+    <section id="manifesto-section" class="container section-block">
+      <div class="bento-card manifesto-card">
+        <div class="manifesto-glow" aria-hidden="true"></div>
+        <span class="eyebrow-pill">&#10022; Prinsip Kerja</span>
+        <blockquote id="manifesto-quote">
+          &ldquo;Pelajaran Terbaik Dimulai Dari Kegagalan Itu Sendiri&rdquo;
+        </blockquote>
+        <p id="manifesto-author">&mdash; Daffa Arraya (The Instructor Noir)</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer & Oversized Outlined Watermark -->
+  <footer id="main-footer" class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand-col">
+        <h3 class="footer-brand-name">The Instructor Noir</h3>
+        <p class="footer-brand-desc">
+          Portofolio dokumentasi backend, proyek musik instrumental, dan catatan belajar RPL oleh Daffa Arraya.
+        </p>
+        <a href="mailto:daffaarya10@gmail.com" class="btn-primary-pill btn-sm">Kirim Email &rarr;</a>
+      </div>
+
+      <div class="footer-link-col">
+        <h4 class="footer-col-title">Navigasi</h4>
+        <a href="#hero-section" class="footer-nav-link">Beranda</a>
+        <a href="#pillars-section" class="footer-nav-link">3 Pilar Utama</a>
+        <a href="#portfolio-section" class="footer-nav-link">Dokumentasi</a>
+        <a href="#manifesto-section" class="footer-nav-link">Prinsip Kerja</a>
+      </div>
+
+      <div class="footer-link-col">
+        <h4 class="footer-col-title">Media Sosial</h4>
+        <a href="https://github.com/noir-daz" target="_blank" rel="noopener noreferrer" class="footer-nav-link">GitHub (noir-daz)</a>
+        <a href="https://instagram.com/arys_nux" target="_blank" rel="noopener noreferrer" class="footer-nav-link">Instagram (arys_nux)</a>
+        <a href="mailto:daffaarya10@gmail.com" class="footer-nav-link">daffaarya10@gmail.com</a>
+        <span class="footer-nav-muted">Facebook: arch noir</span>
+      </div>
+
+      <div class="footer-link-col">
+        <h4 class="footer-col-title">Akses Sistem</h4>
+        <a id="admin-login-link" href="admin.html" class="admin-link">Admin Login</a>
+        <p id="footer-copyright" class="footer-copy">&copy; 2026 Daffa Arraya &mdash; The Instructor Noir.</p>
+      </div>
+    </div>
+
+    <div class="footer-watermark-wrap" aria-hidden="true">
+      <p class="footer-watermark">DAFFA ARRAYA</p>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Konten -->
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-overlay" class="modal-overlay"></div>
+    <div id="modal-box" class="modal-box">
+      <button id="modal-close-btn" type="button" class="modal-close" aria-label="Tutup modal">&times;</button>
+      <img id="modal-image" class="modal-image" src="https://placehold.co/600x400" alt="Gambar sampul konten">
+      <div id="modal-body-wrap" class="modal-body-wrap">
+        <span id="modal-category" class="card-tag"></span>
+        <h2 id="modal-title"></h2>
+        <div id="modal-content" class="modal-content-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Supabase Client CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
